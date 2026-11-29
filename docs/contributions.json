@@ -3,41 +3,6 @@
   "total": 850,
   "days": [
     {
-      "date": "2025-11-23",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-11-26",
-      "count": 3,
-      "color": "#9be9a8"
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
       "date": "2025-11-30",
       "count": 0,
       "color": "#ebedf0"
@@ -1854,6 +1819,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "color": "#ebedf0"
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "color": "#ebedf0"
     }
