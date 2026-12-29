@@ -53,17 +53,6 @@
 
 
 
-<p align="center">
-  <a href="https://ohm5656.github.io/Ohm5656/">
-    <img
-      src="./assets/contribution-meadow.gif"
-      width="100%"
-      alt="GitHub Activity Garden"
-    />
-  </a>
-</p>
-
-
 
 ##  Let's Connect
 
